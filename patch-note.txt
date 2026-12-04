@@ -1,0 +1,1 @@
+Planet Earth v2.0: Added offline support for rain. A local copy is now retained in your socks.
